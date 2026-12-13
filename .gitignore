@@ -1,0 +1,4 @@
+*.mojibake.bak
+*.mojibake.tmp
+vendor/
+.DS_Store

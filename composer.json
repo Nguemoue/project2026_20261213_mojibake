@@ -1,0 +1,16 @@
+{
+    "name": "nguemoue/mojibake",
+    "description": "Fix UTF-8 mojibake and raw Windows-1252 text. One PHP file, zero dependencies.",
+    "type": "project",
+    "license": "MIT",
+    "bin": ["mojibake.php"],
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "files": ["src/mojibake.php"]
+    },
+    "scripts": {
+        "test": "php tests/run.php"
+    }
+}
